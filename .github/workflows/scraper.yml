@@ -49,8 +49,19 @@ jobs:
           fi
           echo "PASS: Correct CHRGE Supabase project verified"
 
-      - name: Run permit scraper
-        env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-        run: python scraper.py --days 365
+      - name: Test permit scraper without database writes
+        run: python scraper.py --days 365 --dry-run --out /tmp/chrge-permits-dry-run.json
+
+      - name: Validate dry-run results
+        run: |
+          python - <<'CHECK'
+          import json
+          from pathlib import Path
+          p = Path('/tmp/chrge-permits-dry-run.json')
+          rows = json.loads(p.read_text())
+          ids = [row['id'] for row in rows]
+          assert rows, 'No permits returned'
+          assert len(ids) == len(set(ids)), 'Duplicate permit IDs detected'
+          print(f'PASS: {len(rows)} unique permits scraped')
+          print('PASS: No Supabase writes performed')
+          CHECK
