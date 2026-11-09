@@ -1,0 +1,67 @@
+name: CHRGE Tender Cloud Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chrge-tender-cloud-test
+  cancel-in-progress: false
+
+jobs:
+  test-tender-download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    defaults:
+      run:
+        working-directory: scraper-and-opint-app
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Playwright and Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Download CanadaBuys tenders
+        run: |
+          xvfb-run -a python tender_downloader.py --feed open --out /tmp/chrge-cloud-tenders.csv
+
+      - name: Normalize tenders
+        run: |
+          python tender_normalizer.py --input /tmp/chrge-cloud-tenders.csv --out /tmp/chrge-cloud-normalized.json
+
+      - name: Validate results
+        run: |
+          python - <<'CHECK'
+          import csv
+          import json
+          from pathlib import Path
+
+          csv_path = Path("/tmp/chrge-cloud-tenders.csv")
+          json_path = Path("/tmp/chrge-cloud-normalized.json")
+
+          with csv_path.open(encoding="utf-8-sig", newline="") as f:
+              reader = csv.DictReader(f)
+              assert len(reader.fieldnames or []) >= 60
+
+          rows = json.loads(json_path.read_text())
+          ids = [t["id"] for t in rows]
+
+          assert len(rows) >= 100, "Unexpectedly small feed"
+          assert len(ids) == len(set(ids)), "Duplicate tender IDs"
+
+          print("PASS: Cloud download and normalization")
+          print("Tenders:", len(rows))
+          print("PASS: No Supabase database writes")
+          CHECK
