@@ -11,3 +11,20 @@ __pycache__/
 dist/
 build/
 *.log
+
+# Local data exports and backups
+scraper-and-opint-app/permits.json
+scraper-and-opint-app/permits_clean.json
+app/index.backup.html
+
+# Local data exports and backups
+scraper-and-opint-app/permits.json
+scraper-and-opint-app/permits_clean.json
+app/index.backup.html
+
+# CHRGE local development backups
+/app/index.before-*.html
+/app/index.pre-live*.html
+/production-api/api/*.before-*.js
+/scraper-and-opint-app/*.before-*.py
+/.github/workflows/*.before-*.yml

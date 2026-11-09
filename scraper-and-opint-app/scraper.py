@@ -689,6 +689,7 @@ def main():
     geo = geocode(s, [r.get("GEO_ID") for r in commercial])
 
     rows, seen = [], set()
+    failed_cities = []
     for rec in commercial:
         p = transform(rec, geo)
         if p and p["id"] not in seen:
@@ -702,6 +703,7 @@ def main():
             leads = fn(s, args.days)
         except Exception as e:  # one broken city must not stop the run
             log.error("%s failed: %s", name.title(), e)
+            failed_cities.append(name)
             continue
         added = 0
         for p in leads:
@@ -710,6 +712,17 @@ def main():
                 rows.append(p)
                 added += 1
         log.info("%s: %s leads", name.title(), added)
+    if failed_cities:
+        raise RuntimeError(
+            "Scraper incomplete; no records uploaded. Failed cities: "
+            + ", ".join(failed_cities)
+        )
+
+    if not rows:
+        raise RuntimeError(
+            "Scraper returned no permits; refusing empty ingestion"
+        )
+
     rows.sort(key=lambda p: p["signal"], reverse=True)
     log.info("  %s leads ready (%s with coordinates)", len(rows), sum(1 for p in rows if p["lat"]))
 
