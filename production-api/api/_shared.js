@@ -1,0 +1,12 @@
+import { createClient } from '@supabase/supabase-js';
+export const env = name => { if (!process.env[name]) throw new Error(`Missing ${name}`); return process.env[name]; };
+export const admin = () => createClient(env('SUPABASE_URL'),env('SUPABASE_SERVICE_ROLE_KEY'),{auth:{persistSession:false}});
+export async function session(req){
+ const token=(req.headers.authorization||'').match(/^Bearer (.+)$/i)?.[1];
+ if(!token) return null;
+ const client=createClient(env('SUPABASE_URL'),env('SUPABASE_ANON_KEY'),{auth:{persistSession:false}});
+ const {data,error}=await client.auth.getUser(token);
+ return error?null:data.user;
+}
+export const fail=(res,code,message)=>res.status(code).json({error:message});
+export const cors=(req,res)=>{res.setHeader('Cache-Control','no-store');res.setHeader('Access-Control-Allow-Headers','Authorization, Content-Type');res.setHeader('Access-Control-Allow-Methods','GET, POST, OPTIONS');if(req.method==='OPTIONS'){res.status(204).end();return true;}return false;};
