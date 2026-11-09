@@ -1,8 +1,9 @@
 name: chrge permit scraper
 
+# P2: Manual validation mode.
+# Restore the daily schedule only after the first
+# successful GitHub Actions ingestion verification.
 on:
-  schedule:
-    - cron: '0 8 * * *'
   workflow_dispatch:
 
 permissions:
