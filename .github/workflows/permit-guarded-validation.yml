@@ -1,0 +1,64 @@
+name: CHRGE Guarded Permit Validation
+
+# Manual-only. Do not enable schedule until reviewed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chrge-guarded-permit-validation
+  cancel-in-progress: false
+
+jobs:
+  validate-permits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    defaults:
+      run:
+        shell: bash
+        working-directory: scraper-and-opint-app
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install scraper dependencies
+        run: |
+          set -euo pipefail
+          python -m pip install -r requirements.txt
+
+      - name: Prepare isolated output directory
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/chrge-permit-validation"
+
+      - name: Scrape and validate without publishing
+        run: |
+          set -euo pipefail
+          python permit_pipeline_safe.py \
+            --output-dir "$RUNNER_TEMP/chrge-permit-validation" \
+            --days 365 \
+            --minimum 1
+
+      - name: Confirm quality report exists
+        run: |
+          set -euo pipefail
+          test -s "$RUNNER_TEMP/chrge-permit-validation/chrge-permits-dry-run.json"
+          test -s "$RUNNER_TEMP/chrge-permit-validation/chrge-permits-quality-report.json"
+          echo "PASS: Scraper output and quality report generated"
+          echo "No publication or database upload configured"
+
+      - name: Verify municipality coverage baseline
+        run: |
+          set -euo pipefail
+          python permit_city_coverage_gate.py \
+            --baseline permit_city_baseline.json \
+            --report "$RUNNER_TEMP/chrge-permit-validation/chrge-permits-quality-report.json"

@@ -1,0 +1,19 @@
+{
+  "source": "Validated dry-run scrape, 2026-11-20",
+  "status": "provisional",
+  "city_counts": {
+    "Brampton": 56,
+    "Burlington": 103,
+    "Caledon": 108,
+    "Calgary": 1171,
+    "Edmonton": 1859,
+    "Mississauga": 730,
+    "Oakville": 256,
+    "Toronto": 3131,
+    "Vancouver": 1244,
+    "Winnipeg": 2270
+  },
+  "total": 10928,
+  "maximum_total_drop_percent": 8,
+  "maximum_city_drop_percent": 15
+}

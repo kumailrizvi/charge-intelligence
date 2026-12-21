@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "source": "run-20261109-215124-761706",
+  "source_sha256": "30540587475f0da504093a733f23de365cabe4b477a14f003f72dfad2c6f1c59",
+  "generated_at": "2026-11-10T03:05:36.446809+00:00",
+  "record_count": 901,
+  "notes": [
+    "Selected municipal permit datasets; coverage differs by city.",
+    "Counts reflect the collected source snapshot, not market-wide totals.",
+    "Priority is a CHRGE signal heuristic, not confirmed demand.",
+    "Estimated project costs are incomplete and not actual spending.",
+    "Monthly application counts are not coverage-adjusted.",
+    "Neighbourhood rankings are based only on available labels."
+  ],
+  "cities": {
+    "Brampton": {
+      "permits": 54,
+      "priority": 0,
+      "change_of_use": 4,
+      "cost_count": 0,
+      "cost_total": 0,
+      "months": {
+        "2026-10": 32,
+        "2026-11": 22
+      },
+      "categories": {
+        "other": 18,
+        "industrial": 14,
+        "restaurant": 9,
+        "retail": 6,
+        "fitness": 4,
+        "auto": 2,
+        "childcare": 1
+      },
+      "neighbourhoods": {
+        "Brampton": 54
+      }
+    },
+    "Burlington": {
+      "permits": 1,
+      "priority": 0,
+      "change_of_use": 0,
+      "cost_count": 1,
+      "cost_total": 180000,
+      "months": {
+        "2026-10": 1
+      },
+      "categories": {
+        "medical": 1
+      },
+      "neighbourhoods": {
+        "Burlington Ward 6": 1
+      }
+    },
+    "Caledon": {
+      "permits": 17,
+      "priority": 0,
+      "change_of_use": 0,
+      "cost_count": 13,
+      "cost_total": 58289549,
+      "months": {
+        "2026-10": 8,
+        "2026-11": 9
+      },
+      "categories": {
+        "other": 10,
+        "restaurant": 2,
+        "salon": 1,
+        "medical": 1,
+        "retail": 1,
+        "childcare": 1,
+        "industrial": 1
+      },
+      "neighbourhoods": {
+        "Caledon": 17
+      }
+    },
+    "Calgary": {
+      "permits": 96,
+      "priority": 0,
+      "change_of_use": 0,
+      "cost_count": 82,
+      "cost_total": 75289653,
+      "months": {
+        "2026-10": 82,
+        "2026-11": 14
+      },
+      "categories": {
+        "industrial": 19,
+        "office": 17,
+        "other": 17,
+        "restaurant": 16,
+        "retail": 14,
+        "fitness": 7,
+        "auto": 3,
+        "salon": 2,
+        "medical": 1
+      },
+      "neighbourhoods": {
+        "Downtown Commercial Core": 8,
+        "Beltline": 4,
+        "Manchester Industrial": 4,
+        "Coventry Hills": 3,
+        "Rangeview": 3,
+        "South Airways": 3,
+        "Franklin": 3,
+        "Varsity": 2,
+        "Calgary International Airport": 2,
+        "Arbour Lake": 2,
+        "Highfield": 2,
+        "Stoney 2": 2,
+        "Great Plains": 2,
+        "Livingston": 2,
+        "Walden": 2,
+        "Fairview Industrial": 2,
+        "East Shepard Industrial": 2,
+        "Eastfield": 2,
+        "Hillhurst": 2,
+        "Midnapore": 1
+      }
+    },
+    "Edmonton": {
+      "permits": 134,
+      "priority": 12,
+      "change_of_use": 17,
+      "cost_count": 127,
+      "cost_total": 61261157,
+      "months": {
+        "2026-10": 92,
+        "2026-11": 42
+      },
+      "categories": {
+        "other": 46,
+        "retail": 27,
+        "office": 18,
+        "restaurant": 14,
+        "industrial": 13,
+        "childcare": 5,
+        "fitness": 4,
+        "education": 4,
+        "medical": 2,
+        "worship": 1
+      },
+      "neighbourhoods": {
+        "Downtown": 10,
+        "Overlanders": 7,
+        "Strathcona Industrial Park": 6,
+        "Queen Mary Park": 5,
+        "Pylypow Industrial": 4,
+        "Balwin": 3,
+        "Garneau": 3,
+        "Twin Brooks": 3,
+        "Inglewood": 2,
+        "Wîhkwêntôwin": 2,
+        "Britannia Youngstown": 2,
+        "Sunwapta Industrial": 2,
+        "Cromdale": 2,
+        "Mccauley": 2,
+        "Kennedale Industrial": 2,
+        "Blatchford Area": 2,
+        "Ellerslie Industrial": 2,
+        "Bonnie Doon": 2,
+        "River Valley Laurier": 2,
+        "Hazeldean": 2
+      }
+    },
+    "Mississauga": {
+      "permits": 7,
+      "priority": 0,
+      "change_of_use": 0,
+      "cost_count": 5,
+      "cost_total": 197870,
+      "months": {
+        "2026-10": 7
+      },
+      "categories": {
+        "retail": 3,
+        "industrial": 3,
+        "entertainment": 1
+      },
+      "neighbourhoods": {
+        "Mississauga Ward 4": 2,
+        "Mississauga Ward 8": 2,
+        "Mississauga Ward 11": 1,
+        "Mississauga Ward 1": 1,
+        "Mississauga Ward 9": 1
+      }
+    },
+    "Oakville": {
+      "permits": 40,
+      "priority": 1,
+      "change_of_use": 0,
+      "cost_count": 35,
+      "cost_total": 37784601,
+      "months": {
+        "2026-10": 33,
+        "2026-11": 7
+      },
+      "categories": {
+        "restaurant": 10,
+        "office": 10,
+        "other": 10,
+        "medical": 3,
+        "fitness": 2,
+        "childcare": 2,
+        "salon": 1,
+        "retail": 1,
+        "auto": 1
+      },
+      "neighbourhoods": {
+        "Oakville": 40
+      }
+    },
+    "Toronto": {
+      "permits": 338,
+      "priority": 54,
+      "change_of_use": 101,
+      "cost_count": 246,
+      "cost_total": 565987323,
+      "months": {
+        "2026-10": 235,
+        "2026-11": 103
+      },
+      "categories": {
+        "office": 118,
+        "restaurant": 57,
+        "retail": 41,
+        "medical": 30,
+        "industrial": 28,
+        "other": 11,
+        "fitness": 10,
+        "education": 9,
+        "salon": 8,
+        "worship": 7,
+        "dental": 6,
+        "hotel": 5,
+        "childcare": 3,
+        "auto": 2,
+        "financial": 2,
+        "entertainment": 1
+      },
+      "neighbourhoods": {
+        "Spadina-Fort York": 59,
+        "Toronto Centre": 36,
+        "University-Rosedale": 24,
+        "Etobicoke North": 18,
+        "Eglinton-Lawrence": 17,
+        "Scarborough North": 17,
+        "Etobicoke-Lakeshore": 15,
+        "Scarborough-Guildwood": 10,
+        "Parkdale-High Park": 10,
+        "Toronto-Danforth": 10,
+        "Willowdale": 10,
+        "Scarborough-Agincourt": 9,
+        "Toronto-St. Paul's": 9,
+        "Scarborough Centre": 9,
+        "Scarborough Southwest": 9,
+        "Humber River-Black Creek": 8,
+        "Don Valley West": 7,
+        "Davenport": 6,
+        "Beaches-East York": 6,
+        "Etobicoke Centre": 5
+      }
+    },
+    "Vancouver": {
+      "permits": 93,
+      "priority": 7,
+      "change_of_use": 15,
+      "cost_count": 90,
+      "cost_total": 147499377,
+      "months": {
+        "2024-01": 2,
+        "2025-08": 2,
+        "2026-02": 2,
+        "2026-04": 7,
+        "2026-05": 4,
+        "2026-06": 4,
+        "2026-07": 6,
+        "2026-08": 11,
+        "2026-09": 16,
+        "2026-10": 39
+      },
+      "categories": {
+        "office": 53,
+        "retail": 14,
+        "restaurant": 9,
+        "other": 7,
+        "fitness": 3,
+        "industrial": 3,
+        "medical": 2,
+        "pharmacy": 1,
+        "hotel": 1
+      },
+      "neighbourhoods": {
+        "Downtown": 43,
+        "Fairview": 12,
+        "West End": 7,
+        "Marpole": 5,
+        "Strathcona": 5,
+        "Sunset": 4,
+        "Riley Park": 4,
+        "Renfrew-Collingwood": 2,
+        "Kitsilano": 2,
+        "Oakridge": 2,
+        "Victoria-Fraserview": 2,
+        "Kensington-Cedar Cottage": 1,
+        "Dunbar-Southlands": 1,
+        "Mount Pleasant": 1
+      }
+    },
+    "Winnipeg": {
+      "permits": 121,
+      "priority": 0,
+      "change_of_use": 12,
+      "cost_count": 0,
+      "cost_total": 0,
+      "months": {
+        "2025-10": 1,
+        "2025-12": 2,
+        "2026-06": 3,
+        "2026-07": 3,
+        "2026-08": 14,
+        "2026-09": 30,
+        "2026-10": 68
+      },
+      "categories": {
+        "other": 69,
+        "office": 14,
+        "industrial": 10,
+        "retail": 6,
+        "restaurant": 6,
+        "fitness": 5,
+        "education": 4,
+        "childcare": 3,
+        "medical": 2,
+        "salon": 1,
+        "worship": 1
+      },
+      "neighbourhoods": {
+        "St. James Industrial": 6,
+        "South Portage": 6,
+        "Regent": 4,
+        "University": 4,
+        "South Point Douglas": 3,
+        "Earl Grey": 3,
+        "West Alexander": 3,
+        "Buffalo": 3,
+        "Tyne-Tees": 3,
+        "North St. Boniface": 3,
+        "Tuxedo Industrial": 3,
+        "Norwood East": 3,
+        "Spence": 3,
+        "Portage & Main": 3,
+        "Murray Industrial Park": 3,
+        "Sage Creek": 2,
+        "St. Vital Centre": 2,
+        "Central St. Boniface": 2,
+        "Airport": 2,
+        "Kildonan Drive": 2
+      }
+    }
+  }
+}

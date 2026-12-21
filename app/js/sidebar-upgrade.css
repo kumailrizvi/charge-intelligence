@@ -1,0 +1,79 @@
+
+/* CHRGE navigation upgrade.
+   Scoped to the existing navigation container only. */
+
+.chrge-nav-upgraded {
+  --chrge-nav-accent: #2563eb;
+  --chrge-nav-radius: 10px;
+}
+
+.chrge-nav-upgraded .chrge-nav-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 4px 14px;
+  color: var(--muted, #64748b);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .09em;
+}
+
+.chrge-nav-upgraded .chrge-nav-toggle {
+  border: 1px solid var(--border, #d9e0e8);
+  background: transparent;
+  color: inherit;
+  padding: 5px 8px;
+  font: inherit;
+  font-size: 11px;
+  letter-spacing: 0;
+  font-weight: 600;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.chrge-nav-upgraded [data-view] {
+  border-radius: var(--chrge-nav-radius);
+  transition: background-color .14s ease,
+              box-shadow .14s ease,
+              transform .14s ease;
+}
+
+.chrge-nav-upgraded [data-view]:hover {
+  background-color: rgba(100, 116, 139, .12);
+}
+
+.chrge-nav-upgraded [data-view][aria-selected="true"] {
+  background-color: rgba(37, 99, 235, .13);
+  color: var(--chrge-nav-accent);
+  box-shadow: inset 3px 0 0 var(--chrge-nav-accent);
+  font-weight: 700;
+}
+
+.chrge-nav-upgraded [data-view]:focus-visible,
+.chrge-nav-upgraded .chrge-nav-toggle:focus-visible {
+  outline: 2px solid var(--chrge-nav-accent);
+  outline-offset: 3px;
+}
+
+.chrge-nav-upgraded.chrge-nav-collapsed
+[data-view]:not([aria-selected="true"]) {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .chrge-nav-upgraded .chrge-nav-heading {
+    margin-top: 4px;
+    margin-bottom: 8px;
+  }
+
+  .chrge-nav-upgraded [data-view] {
+    min-height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chrge-nav-upgraded [data-view] {
+    transition: none;
+  }
+}

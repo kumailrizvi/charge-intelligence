@@ -1,0 +1,77 @@
+
+/* CHRGE reusable opportunity controls */
+
+.chrge-filter-toolbar,
+.chrge-permit-discovery {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid var(--border, #d6dce4);
+  border-radius: 12px;
+}
+
+.chrge-filter-toolbar {
+  background: var(--card-bg, transparent);
+}
+
+.chrge-filter-fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.chrge-filter-fields select,
+.chrge-filter-fields input {
+  min-height: 40px;
+  min-width: 155px;
+  max-width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border, #cbd5e1);
+  border-radius: 8px;
+  background: var(--surface, transparent);
+  color: inherit;
+  font: inherit;
+}
+
+.chrge-filter-fields input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.chrge-permit-discovery > h2 {
+  margin-top: 0;
+}
+
+.chrge-permit-result {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border, #e2e8f0);
+}
+
+.chrge-permit-result p {
+  font-size: 12px;
+  opacity: .75;
+  margin: 5px 0 0;
+}
+
+.chrge-filter-fields :focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+  .chrge-filter-fields {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .chrge-filter-fields select,
+  .chrge-filter-fields input,
+  .chrge-filter-fields button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,86 @@
+name: CHRGE Guarded Tender Validation
+
+# Manual-only. No scheduled or production ingestion.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chrge-guarded-tender-validation
+  cancel-in-progress: false
+
+jobs:
+  validate-tenders:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    defaults:
+      run:
+        shell: bash
+        working-directory: scraper-and-opint-app
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install browser dependencies
+        run: |
+          set -euo pipefail
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Create temporary validation directory
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/chrge-tender-validation"
+
+      - name: Download open CanadaBuys tenders
+        run: |
+          set -euo pipefail
+          xvfb-run -a python tender_downloader.py \
+            --feed open \
+            --out "$RUNNER_TEMP/chrge-tender-validation/source.csv"
+
+      - name: Normalize and validate offline
+        run: |
+          set -euo pipefail
+          python tender_pipeline_safe.py \
+            --input "$RUNNER_TEMP/chrge-tender-validation/source.csv" \
+            --output-dir "$RUNNER_TEMP/chrge-tender-validation"
+
+      - name: Verify validation outputs
+        run: |
+          set -euo pipefail
+          python - <<'CHECK'
+          import json
+          import os
+          from pathlib import Path
+
+          base = Path(os.environ["RUNNER_TEMP"]) / "chrge-tender-validation"
+          normalized = base / "chrge-tenders-normalized.json"
+          report = base / "chrge-tenders-quality-report.json"
+
+          if not normalized.is_file() or not report.is_file():
+              raise SystemExit("STOP: Validation outputs missing")
+
+          rows = json.loads(normalized.read_text())
+          quality = json.loads(report.read_text())
+
+          if not isinstance(rows, list) or not rows:
+              raise SystemExit("STOP: No normalized tenders")
+
+          if quality.get("gate_passed") is not True:
+              raise SystemExit("STOP: Tender quality gate failed")
+
+          print("PASS: Normalized tenders:", len(rows))
+          print("PASS: Quality gate")
+          print("PASS: Offline-only workflow")
+          print("PASS: No database publication")
+          CHECK

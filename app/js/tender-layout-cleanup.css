@@ -1,0 +1,68 @@
+
+/* Restore the original sidebar without our extra visual treatment. */
+.chrge-nav-heading,
+.chrge-nav-toggle {
+  display: none !important;
+}
+
+/* Compact opportunity filters; not another large dashboard card. */
+#viewFind .chrge-tender-compact-toolbar {
+  margin: 12px 0 20px;
+  padding: 8px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+#viewFind .chrge-tender-compact-toolbar > strong {
+  font-size: 12px;
+  color: var(--muted, #64748b);
+}
+
+#viewFind .chrge-tender-compact-toolbar .chrge-filter-fields {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+#viewFind .chrge-tender-compact-toolbar select {
+  width: auto;
+  flex: 1 1 175px;
+  min-width: 145px;
+  max-width: 260px;
+}
+
+#viewFind .chrge-tender-compact-toolbar button {
+  width: auto;
+  flex: 0 0 auto;
+}
+
+/* Saved tools should be secondary and much less prominent. */
+#viewFind .chrge-tender-secondary {
+  margin: 16px 0 8px;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+#viewFind .chrge-tender-secondary h2 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+#viewFind .chrge-tender-secondary input {
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  #viewFind .chrge-tender-compact-toolbar select {
+    max-width: none;
+    flex: 1 1 100%;
+  }
+
+  #viewFind .chrge-tender-secondary {
+    padding: 12px;
+  }
+}

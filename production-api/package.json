@@ -1,1 +1,11 @@
-{"name":"chrge-production-api","private":true,"type":"module","scripts":{"dev":"vercel dev","check":"node --check api/ai.js && node --check api/permits.js && node --check api/contacts.js && node --check api/alerts.js"},"dependencies":{"@supabase/supabase-js":"^2.49.0"}}
+{
+  "name": "chrge-production-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check api/ai.js && node --check api/permits.js && node --check api/contacts.js && node --check api/alerts.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0"
+  }
+}

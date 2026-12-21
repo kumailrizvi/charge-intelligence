@@ -1,0 +1,62 @@
+
+/* Preserve Permit leads as the primary page content. */
+
+#chrgePermitToolsDrawer.chrge-permit-tools {
+  margin: 32px 0 24px;
+  border: 1px solid var(--border, #dce2e9);
+  border-radius: 14px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.chrge-permit-tools-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style-position: inside;
+}
+
+.chrge-permit-tools-summary:hover {
+  background: rgba(100,116,139,.06);
+}
+
+.chrge-permit-tools-summary:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: -3px;
+}
+
+.chrge-permit-tools-hint {
+  font-size: 12px;
+  font-weight: 400;
+  opacity: .7;
+}
+
+.chrge-permit-tools-body {
+  padding: 4px 18px 18px;
+  border-top: 1px solid var(--border, #dce2e9);
+}
+
+.chrge-permit-tools-body > section {
+  margin: 14px 0;
+}
+
+@media (max-width: 700px) {
+  .chrge-permit-tools-summary {
+    padding: 14px;
+    align-items: flex-start;
+  }
+
+  .chrge-permit-tools-hint {
+    width: 100%;
+  }
+
+  .chrge-permit-tools-body {
+    padding: 4px 10px 12px;
+  }
+}

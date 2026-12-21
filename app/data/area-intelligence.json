@@ -1,0 +1,1476 @@
+{
+  "schema_version": 1,
+  "source_type": "municipal_permit_dry_run",
+  "source_run": "run-20261109-215124-761706",
+  "generated_at": "2026-11-10T02:58:34.551020+00:00",
+  "record_count": 901,
+  "coverage": {
+    "first_application_date": "2024-01-17",
+    "last_application_date": "2026-11-09",
+    "application_dates_present": 901,
+    "cities": [
+      "Brampton",
+      "Burlington",
+      "Caledon",
+      "Calgary",
+      "Edmonton",
+      "Mississauga",
+      "Oakville",
+      "Toronto",
+      "Vancouver",
+      "Winnipeg"
+    ],
+    "categories": [
+      "auto",
+      "childcare",
+      "dental",
+      "education",
+      "entertainment",
+      "financial",
+      "fitness",
+      "hotel",
+      "industrial",
+      "medical",
+      "office",
+      "other",
+      "pharmacy",
+      "restaurant",
+      "retail",
+      "salon",
+      "worship"
+    ]
+  },
+  "high_signal_threshold": 80,
+  "groups": [
+    {
+      "city": "Brampton",
+      "category": "auto",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "childcare",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "fitness",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "fitness",
+      "month": "2026-11",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "industrial",
+      "month": "2026-10",
+      "count": 5,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "industrial",
+      "month": "2026-11",
+      "count": 9,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "other",
+      "month": "2026-10",
+      "count": 12,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "other",
+      "month": "2026-11",
+      "count": 6,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "restaurant",
+      "month": "2026-10",
+      "count": 5,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "restaurant",
+      "month": "2026-11",
+      "count": 4,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "retail",
+      "month": "2026-10",
+      "count": 5,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Brampton",
+      "category": "retail",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Burlington",
+      "category": "medical",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 180000
+    },
+    {
+      "city": "Caledon",
+      "category": "childcare",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Caledon",
+      "category": "industrial",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 166131
+    },
+    {
+      "city": "Caledon",
+      "category": "medical",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 24500
+    },
+    {
+      "city": "Caledon",
+      "category": "other",
+      "month": "2026-10",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 46500
+    },
+    {
+      "city": "Caledon",
+      "category": "other",
+      "month": "2026-11",
+      "count": 7,
+      "high_signal": 0,
+      "cost_count": 6,
+      "cost_total": 52600
+    },
+    {
+      "city": "Caledon",
+      "category": "restaurant",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 89373
+    },
+    {
+      "city": "Caledon",
+      "category": "retail",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Caledon",
+      "category": "salon",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 57910445
+    },
+    {
+      "city": "Calgary",
+      "category": "auto",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 18000000
+    },
+    {
+      "city": "Calgary",
+      "category": "auto",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 50000
+    },
+    {
+      "city": "Calgary",
+      "category": "fitness",
+      "month": "2026-10",
+      "count": 6,
+      "high_signal": 0,
+      "cost_count": 6,
+      "cost_total": 919500
+    },
+    {
+      "city": "Calgary",
+      "category": "fitness",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 10400000
+    },
+    {
+      "city": "Calgary",
+      "category": "industrial",
+      "month": "2026-10",
+      "count": 18,
+      "high_signal": 0,
+      "cost_count": 16,
+      "cost_total": 4481191
+    },
+    {
+      "city": "Calgary",
+      "category": "industrial",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 7000
+    },
+    {
+      "city": "Calgary",
+      "category": "medical",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 376000
+    },
+    {
+      "city": "Calgary",
+      "category": "office",
+      "month": "2026-10",
+      "count": 15,
+      "high_signal": 0,
+      "cost_count": 14,
+      "cost_total": 3304150
+    },
+    {
+      "city": "Calgary",
+      "category": "office",
+      "month": "2026-11",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 301000
+    },
+    {
+      "city": "Calgary",
+      "category": "other",
+      "month": "2026-10",
+      "count": 13,
+      "high_signal": 0,
+      "cost_count": 10,
+      "cost_total": 28586701
+    },
+    {
+      "city": "Calgary",
+      "category": "other",
+      "month": "2026-11",
+      "count": 4,
+      "high_signal": 0,
+      "cost_count": 3,
+      "cost_total": 939345
+    },
+    {
+      "city": "Calgary",
+      "category": "restaurant",
+      "month": "2026-10",
+      "count": 13,
+      "high_signal": 0,
+      "cost_count": 13,
+      "cost_total": 1463766
+    },
+    {
+      "city": "Calgary",
+      "category": "restaurant",
+      "month": "2026-11",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 3,
+      "cost_total": 140000
+    },
+    {
+      "city": "Calgary",
+      "category": "retail",
+      "month": "2026-10",
+      "count": 12,
+      "high_signal": 0,
+      "cost_count": 9,
+      "cost_total": 6172500
+    },
+    {
+      "city": "Calgary",
+      "category": "retail",
+      "month": "2026-11",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 148500
+    },
+    {
+      "city": "Calgary",
+      "category": "salon",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Edmonton",
+      "category": "childcare",
+      "month": "2026-10",
+      "count": 3,
+      "high_signal": 1,
+      "cost_count": 3,
+      "cost_total": 277500
+    },
+    {
+      "city": "Edmonton",
+      "category": "childcare",
+      "month": "2026-11",
+      "count": 2,
+      "high_signal": 1,
+      "cost_count": 2,
+      "cost_total": 200001
+    },
+    {
+      "city": "Edmonton",
+      "category": "education",
+      "month": "2026-10",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 2804601
+    },
+    {
+      "city": "Edmonton",
+      "category": "education",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 559550
+    },
+    {
+      "city": "Edmonton",
+      "category": "fitness",
+      "month": "2026-10",
+      "count": 3,
+      "high_signal": 1,
+      "cost_count": 3,
+      "cost_total": 332000
+    },
+    {
+      "city": "Edmonton",
+      "category": "fitness",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 20000
+    },
+    {
+      "city": "Edmonton",
+      "category": "industrial",
+      "month": "2026-10",
+      "count": 10,
+      "high_signal": 0,
+      "cost_count": 10,
+      "cost_total": 2345235
+    },
+    {
+      "city": "Edmonton",
+      "category": "industrial",
+      "month": "2026-11",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 25000
+    },
+    {
+      "city": "Edmonton",
+      "category": "medical",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 1000
+    },
+    {
+      "city": "Edmonton",
+      "category": "medical",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Edmonton",
+      "category": "office",
+      "month": "2026-10",
+      "count": 12,
+      "high_signal": 2,
+      "cost_count": 11,
+      "cost_total": 2746113
+    },
+    {
+      "city": "Edmonton",
+      "category": "office",
+      "month": "2026-11",
+      "count": 6,
+      "high_signal": 0,
+      "cost_count": 6,
+      "cost_total": 1074611
+    },
+    {
+      "city": "Edmonton",
+      "category": "other",
+      "month": "2026-10",
+      "count": 28,
+      "high_signal": 0,
+      "cost_count": 28,
+      "cost_total": 12519215
+    },
+    {
+      "city": "Edmonton",
+      "category": "other",
+      "month": "2026-11",
+      "count": 18,
+      "high_signal": 0,
+      "cost_count": 18,
+      "cost_total": 13423697
+    },
+    {
+      "city": "Edmonton",
+      "category": "restaurant",
+      "month": "2026-10",
+      "count": 11,
+      "high_signal": 2,
+      "cost_count": 11,
+      "cost_total": 3185000
+    },
+    {
+      "city": "Edmonton",
+      "category": "restaurant",
+      "month": "2026-11",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 3,
+      "cost_total": 1050000
+    },
+    {
+      "city": "Edmonton",
+      "category": "retail",
+      "month": "2026-10",
+      "count": 20,
+      "high_signal": 5,
+      "cost_count": 19,
+      "cost_total": 20164634
+    },
+    {
+      "city": "Edmonton",
+      "category": "retail",
+      "month": "2026-11",
+      "count": 7,
+      "high_signal": 0,
+      "cost_count": 6,
+      "cost_total": 235000
+    },
+    {
+      "city": "Edmonton",
+      "category": "worship",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 298000
+    },
+    {
+      "city": "Mississauga",
+      "category": "entertainment",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 58890
+    },
+    {
+      "city": "Mississauga",
+      "category": "industrial",
+      "month": "2026-10",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 3,
+      "cost_total": 90180
+    },
+    {
+      "city": "Mississauga",
+      "category": "retail",
+      "month": "2026-10",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 48800
+    },
+    {
+      "city": "Oakville",
+      "category": "auto",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 600000
+    },
+    {
+      "city": "Oakville",
+      "category": "childcare",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 28000000
+    },
+    {
+      "city": "Oakville",
+      "category": "fitness",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 302000
+    },
+    {
+      "city": "Oakville",
+      "category": "medical",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 1,
+      "cost_count": 2,
+      "cost_total": 1610000
+    },
+    {
+      "city": "Oakville",
+      "category": "medical",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 48769
+    },
+    {
+      "city": "Oakville",
+      "category": "office",
+      "month": "2026-10",
+      "count": 7,
+      "high_signal": 0,
+      "cost_count": 7,
+      "cost_total": 3419000
+    },
+    {
+      "city": "Oakville",
+      "category": "office",
+      "month": "2026-11",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 3,
+      "cost_total": 199214
+    },
+    {
+      "city": "Oakville",
+      "category": "other",
+      "month": "2026-10",
+      "count": 7,
+      "high_signal": 0,
+      "cost_count": 6,
+      "cost_total": 255597
+    },
+    {
+      "city": "Oakville",
+      "category": "other",
+      "month": "2026-11",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 733333
+    },
+    {
+      "city": "Oakville",
+      "category": "restaurant",
+      "month": "2026-10",
+      "count": 10,
+      "high_signal": 0,
+      "cost_count": 8,
+      "cost_total": 2410000
+    },
+    {
+      "city": "Oakville",
+      "category": "retail",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 50000
+    },
+    {
+      "city": "Oakville",
+      "category": "salon",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 156688
+    },
+    {
+      "city": "Toronto",
+      "category": "auto",
+      "month": "2026-11",
+      "count": 2,
+      "high_signal": 1,
+      "cost_count": 1,
+      "cost_total": 2300000
+    },
+    {
+      "city": "Toronto",
+      "category": "childcare",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 1,
+      "cost_count": 1,
+      "cost_total": 138000000
+    },
+    {
+      "city": "Toronto",
+      "category": "childcare",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Toronto",
+      "category": "dental",
+      "month": "2026-10",
+      "count": 5,
+      "high_signal": 4,
+      "cost_count": 5,
+      "cost_total": 2345000
+    },
+    {
+      "city": "Toronto",
+      "category": "dental",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 40000
+    },
+    {
+      "city": "Toronto",
+      "category": "education",
+      "month": "2026-10",
+      "count": 7,
+      "high_signal": 0,
+      "cost_count": 5,
+      "cost_total": 1121100
+    },
+    {
+      "city": "Toronto",
+      "category": "education",
+      "month": "2026-11",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 41950000
+    },
+    {
+      "city": "Toronto",
+      "category": "entertainment",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 10000
+    },
+    {
+      "city": "Toronto",
+      "category": "financial",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 259738
+    },
+    {
+      "city": "Toronto",
+      "category": "financial",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 507008
+    },
+    {
+      "city": "Toronto",
+      "category": "fitness",
+      "month": "2026-10",
+      "count": 9,
+      "high_signal": 6,
+      "cost_count": 6,
+      "cost_total": 56251712
+    },
+    {
+      "city": "Toronto",
+      "category": "fitness",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 40000
+    },
+    {
+      "city": "Toronto",
+      "category": "hotel",
+      "month": "2026-10",
+      "count": 5,
+      "high_signal": 1,
+      "cost_count": 3,
+      "cost_total": 49560000
+    },
+    {
+      "city": "Toronto",
+      "category": "industrial",
+      "month": "2026-10",
+      "count": 16,
+      "high_signal": 1,
+      "cost_count": 12,
+      "cost_total": 2348998
+    },
+    {
+      "city": "Toronto",
+      "category": "industrial",
+      "month": "2026-11",
+      "count": 12,
+      "high_signal": 2,
+      "cost_count": 10,
+      "cost_total": 3520000
+    },
+    {
+      "city": "Toronto",
+      "category": "medical",
+      "month": "2026-10",
+      "count": 18,
+      "high_signal": 5,
+      "cost_count": 15,
+      "cost_total": 18184568
+    },
+    {
+      "city": "Toronto",
+      "category": "medical",
+      "month": "2026-11",
+      "count": 12,
+      "high_signal": 0,
+      "cost_count": 10,
+      "cost_total": 510000
+    },
+    {
+      "city": "Toronto",
+      "category": "office",
+      "month": "2026-10",
+      "count": 84,
+      "high_signal": 5,
+      "cost_count": 66,
+      "cost_total": 97897196
+    },
+    {
+      "city": "Toronto",
+      "category": "office",
+      "month": "2026-11",
+      "count": 34,
+      "high_signal": 1,
+      "cost_count": 23,
+      "cost_total": 15049863
+    },
+    {
+      "city": "Toronto",
+      "category": "other",
+      "month": "2026-10",
+      "count": 7,
+      "high_signal": 0,
+      "cost_count": 6,
+      "cost_total": 1025000
+    },
+    {
+      "city": "Toronto",
+      "category": "other",
+      "month": "2026-11",
+      "count": 4,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 11000
+    },
+    {
+      "city": "Toronto",
+      "category": "restaurant",
+      "month": "2026-10",
+      "count": 39,
+      "high_signal": 13,
+      "cost_count": 24,
+      "cost_total": 2217640
+    },
+    {
+      "city": "Toronto",
+      "category": "restaurant",
+      "month": "2026-11",
+      "count": 18,
+      "high_signal": 5,
+      "cost_count": 12,
+      "cost_total": 1546000
+    },
+    {
+      "city": "Toronto",
+      "category": "retail",
+      "month": "2026-10",
+      "count": 30,
+      "high_signal": 3,
+      "cost_count": 17,
+      "cost_total": 125051500
+    },
+    {
+      "city": "Toronto",
+      "category": "retail",
+      "month": "2026-11",
+      "count": 11,
+      "high_signal": 1,
+      "cost_count": 9,
+      "cost_total": 5464000
+    },
+    {
+      "city": "Toronto",
+      "category": "salon",
+      "month": "2026-10",
+      "count": 6,
+      "high_signal": 4,
+      "cost_count": 6,
+      "cost_total": 286000
+    },
+    {
+      "city": "Toronto",
+      "category": "salon",
+      "month": "2026-11",
+      "count": 2,
+      "high_signal": 1,
+      "cost_count": 1,
+      "cost_total": 100000
+    },
+    {
+      "city": "Toronto",
+      "category": "worship",
+      "month": "2026-10",
+      "count": 6,
+      "high_signal": 0,
+      "cost_count": 5,
+      "cost_total": 391000
+    },
+    {
+      "city": "Toronto",
+      "category": "worship",
+      "month": "2026-11",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Vancouver",
+      "category": "fitness",
+      "month": "2026-09",
+      "count": 1,
+      "high_signal": 1,
+      "cost_count": 1,
+      "cost_total": 135000
+    },
+    {
+      "city": "Vancouver",
+      "category": "fitness",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 100000
+    },
+    {
+      "city": "Vancouver",
+      "category": "hotel",
+      "month": "2026-08",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 619699
+    },
+    {
+      "city": "Vancouver",
+      "category": "industrial",
+      "month": "2026-09",
+      "count": 3,
+      "high_signal": 1,
+      "cost_count": 3,
+      "cost_total": 227500
+    },
+    {
+      "city": "Vancouver",
+      "category": "medical",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 1025000
+    },
+    {
+      "city": "Vancouver",
+      "category": "office",
+      "month": "2026-04",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 3,
+      "cost_total": 378000
+    },
+    {
+      "city": "Vancouver",
+      "category": "office",
+      "month": "2026-05",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 573000
+    },
+    {
+      "city": "Vancouver",
+      "category": "office",
+      "month": "2026-06",
+      "count": 1,
+      "high_signal": 1,
+      "cost_count": 1,
+      "cost_total": 1900000
+    },
+    {
+      "city": "Vancouver",
+      "category": "office",
+      "month": "2026-07",
+      "count": 4,
+      "high_signal": 0,
+      "cost_count": 4,
+      "cost_total": 1265001
+    },
+    {
+      "city": "Vancouver",
+      "category": "office",
+      "month": "2026-08",
+      "count": 5,
+      "high_signal": 1,
+      "cost_count": 5,
+      "cost_total": 1675000
+    },
+    {
+      "city": "Vancouver",
+      "category": "office",
+      "month": "2026-09",
+      "count": 7,
+      "high_signal": 0,
+      "cost_count": 7,
+      "cost_total": 3599000
+    },
+    {
+      "city": "Vancouver",
+      "category": "office",
+      "month": "2026-10",
+      "count": 31,
+      "high_signal": 1,
+      "cost_count": 31,
+      "cost_total": 7889000
+    },
+    {
+      "city": "Vancouver",
+      "category": "other",
+      "month": "2024-01",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Vancouver",
+      "category": "other",
+      "month": "2026-02",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 2005000
+    },
+    {
+      "city": "Vancouver",
+      "category": "other",
+      "month": "2026-04",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 10942539
+    },
+    {
+      "city": "Vancouver",
+      "category": "other",
+      "month": "2026-05",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 636930
+    },
+    {
+      "city": "Vancouver",
+      "category": "other",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 8000
+    },
+    {
+      "city": "Vancouver",
+      "category": "pharmacy",
+      "month": "2026-08",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 50000
+    },
+    {
+      "city": "Vancouver",
+      "category": "restaurant",
+      "month": "2025-08",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 83080000
+    },
+    {
+      "city": "Vancouver",
+      "category": "restaurant",
+      "month": "2026-04",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 100000
+    },
+    {
+      "city": "Vancouver",
+      "category": "restaurant",
+      "month": "2026-05",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 100000
+    },
+    {
+      "city": "Vancouver",
+      "category": "restaurant",
+      "month": "2026-06",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 3,
+      "cost_total": 1340000
+    },
+    {
+      "city": "Vancouver",
+      "category": "restaurant",
+      "month": "2026-07",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 30000
+    },
+    {
+      "city": "Vancouver",
+      "category": "restaurant",
+      "month": "2026-08",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 4000000
+    },
+    {
+      "city": "Vancouver",
+      "category": "retail",
+      "month": "2026-04",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 2,
+      "cost_total": 23938000
+    },
+    {
+      "city": "Vancouver",
+      "category": "retail",
+      "month": "2026-07",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 1,
+      "cost_total": 90000
+    },
+    {
+      "city": "Vancouver",
+      "category": "retail",
+      "month": "2026-08",
+      "count": 3,
+      "high_signal": 1,
+      "cost_count": 2,
+      "cost_total": 400000
+    },
+    {
+      "city": "Vancouver",
+      "category": "retail",
+      "month": "2026-09",
+      "count": 5,
+      "high_signal": 1,
+      "cost_count": 5,
+      "cost_total": 784708
+    },
+    {
+      "city": "Vancouver",
+      "category": "retail",
+      "month": "2026-10",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 3,
+      "cost_total": 608000
+    },
+    {
+      "city": "Winnipeg",
+      "category": "childcare",
+      "month": "2026-08",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "education",
+      "month": "2026-08",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "education",
+      "month": "2026-09",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "education",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "fitness",
+      "month": "2026-06",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "fitness",
+      "month": "2026-07",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "fitness",
+      "month": "2026-09",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "fitness",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "industrial",
+      "month": "2025-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "industrial",
+      "month": "2025-12",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "industrial",
+      "month": "2026-06",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "industrial",
+      "month": "2026-09",
+      "count": 5,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "industrial",
+      "month": "2026-10",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "medical",
+      "month": "2026-09",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "office",
+      "month": "2025-12",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "office",
+      "month": "2026-08",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "office",
+      "month": "2026-09",
+      "count": 7,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "office",
+      "month": "2026-10",
+      "count": 3,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "other",
+      "month": "2026-06",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "other",
+      "month": "2026-07",
+      "count": 2,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "other",
+      "month": "2026-08",
+      "count": 4,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "other",
+      "month": "2026-09",
+      "count": 8,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "other",
+      "month": "2026-10",
+      "count": 54,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "restaurant",
+      "month": "2026-08",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "restaurant",
+      "month": "2026-09",
+      "count": 5,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "retail",
+      "month": "2026-08",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "retail",
+      "month": "2026-10",
+      "count": 5,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "salon",
+      "month": "2026-10",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    },
+    {
+      "city": "Winnipeg",
+      "category": "worship",
+      "month": "2026-08",
+      "count": 1,
+      "high_signal": 0,
+      "cost_count": 0,
+      "cost_total": 0
+    }
+  ],
+  "limitations": [
+    "A snapshot of selected municipal commercial permits, not all Canadian activity.",
+    "Requested scrape window does not guarantee each city's date coverage.",
+    "Estimated project costs are not actual construction spending.",
+    "Missing costs are excluded from cost totals.",
+    "High signal is a CHRGE heuristic, not confirmed sales intent.",
+    "Counts are not adjusted for city population or dataset completeness."
+  ]
+}

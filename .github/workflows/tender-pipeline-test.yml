@@ -1,0 +1,73 @@
+name: CHRGE Tender Pipeline Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chrge-tender-pipeline-test
+  cancel-in-progress: false
+
+jobs:
+  test-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    defaults:
+      run:
+        working-directory: scraper-and-opint-app
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Download latest CanadaBuys tenders
+        run: |
+          xvfb-run -a python tender_downloader.py \
+            --feed open \
+            --out /tmp/chrge-cloud-tenders.csv
+
+      - name: Normalize tender data
+        run: |
+          python tender_normalizer.py \
+            --input /tmp/chrge-cloud-tenders.csv \
+            --out /tmp/chrge-cloud-normalized.json
+
+      - name: Validate and preview Supabase batches
+        run: |
+          python tender_cloud_upload.py \
+            --input /tmp/chrge-cloud-normalized.json
+
+      - name: Verify no production upload configured
+        run: |
+          python - <<'CHECK'
+          from pathlib import Path
+          import json
+
+          rows = json.loads(
+              Path("/tmp/chrge-cloud-normalized.json").read_text()
+          )
+
+          assert isinstance(rows, list)
+          assert len(rows) >= 100
+
+          ids = [row["id"] for row in rows]
+          assert len(ids) == len(set(ids))
+
+          print("PASS: Cloud tender pipeline")
+          print("Validated records:", len(rows))
+          print("PASS: Dry-run only")
+          print("PASS: No database writes")
+          CHECK

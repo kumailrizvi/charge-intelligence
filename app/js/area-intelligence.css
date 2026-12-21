@@ -1,0 +1,77 @@
+
+#chrgeAreaIntelligence.chrge-area-intelligence {
+  margin: 26px 0;
+  padding: 22px;
+  border: 1px solid var(--border, #dce2e9);
+  border-radius: 16px;
+}
+.chrge-ai-header h2 { margin: 0 0 5px; font-size: 22px; }
+.chrge-ai-header p {
+  margin: 0; font-size: 13px; opacity: .7;
+}
+.chrge-ai-filters {
+  display: flex; flex-wrap: wrap; gap: 10px;
+  margin: 18px 0;
+}
+.chrge-ai-filters select {
+  min-width: 180px; max-width: 100%; padding: 10px;
+  border: 1px solid var(--border, #cbd5e1);
+  border-radius: 9px; background: transparent;
+  color: inherit; font: inherit;
+}
+.chrge-ai-kpis {
+  display: grid; grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 10px; margin-bottom: 20px;
+}
+.chrge-ai-kpi {
+  border: 1px solid var(--border,#dce2e9);
+  border-radius: 11px; padding: 15px;
+  display: flex; flex-direction: column; gap: 7px;
+}
+.chrge-ai-kpi span { font-size: 12px; opacity: .75; }
+.chrge-ai-kpi strong { font-size: 23px; }
+.chrge-ai-kpi small { font-size: 11px; opacity: .65; }
+.chrge-ai-layout {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+}
+.chrge-ai-chart {
+  min-width: 0; padding: 16px;
+  border: 1px solid var(--border,#dce2e9);
+  border-radius: 11px;
+}
+.chrge-ai-chart h3 { font-size: 15px; margin: 0 0 15px; }
+.chrge-ai-bar-row {
+  display: grid; grid-template-columns: minmax(80px, 120px) 1fr 43px;
+  align-items: center; gap: 9px; margin: 10px 0;
+}
+.chrge-ai-bar-label {
+  font-size: 12px; overflow: hidden;
+  text-overflow: ellipsis; white-space: nowrap;
+}
+.chrge-ai-bar-track {
+  background: rgba(128,128,128,.11);
+  height: 9px; border-radius: 20px;
+  overflow: hidden;
+}
+.chrge-ai-bar-fill {
+  background: #64748b; height: 100%; border-radius: 20px;
+}
+.chrge-ai-bar-number {
+  font-size: 12px; text-align: right;
+}
+.chrge-ai-footnote {
+  font-size: 11px; opacity: .65;
+  line-height: 1.5; margin: 16px 0 0;
+}
+@media(max-width:950px) {
+  .chrge-ai-kpis { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .chrge-ai-layout { grid-template-columns: 1fr; }
+}
+@media(max-width:550px) {
+  #chrgeAreaIntelligence { padding: 12px; }
+  .chrge-ai-kpis { grid-template-columns: 1fr 1fr; }
+  .chrge-ai-kpi { padding: 10px; }
+  .chrge-ai-kpi strong { font-size: 19px; }
+  .chrge-ai-filters select { width: 100%; }
+}

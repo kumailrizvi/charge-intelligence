@@ -1,0 +1,108 @@
+
+/* Compact extension inside the existing Area Intelligence view */
+#chrgeMarketComparison {
+  border-top: 1px solid var(--border,#ddd);
+  margin-top: 24px;
+  padding-top: 20px;
+}
+#chrgeMarketComparison h3 { margin: 0 0 7px; }
+#chrgeMarketComparison > p {
+  font-size: 12px;
+  opacity: .72;
+}
+.chrge-market-controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+.chrge-market-controls select {
+  flex: 1;
+  min-width: 160px;
+  padding: 10px;
+  border-radius: 9px;
+  border: 1px solid var(--border,#cbd5e1);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.chrge-market-cards,
+.chrge-market-trends,
+.chrge-market-districts {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+.chrge-market-card,
+.chrge-market-trend,
+.chrge-market-district {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid var(--border,#ddd);
+  border-radius: 11px;
+}
+.chrge-market-card h4,
+.chrge-market-trend h4,
+.chrge-market-district h4 {
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+.chrge-market-categories {
+  border-top: 1px solid var(--border,#ddd);
+  margin-top: 12px;
+  padding-top: 8px;
+}
+.chrge-market-categories h5 {
+  margin: 0 0 8px;
+}
+.chrge-market-metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 12px;
+}
+.chrge-market-metric span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  opacity: .8;
+}
+.chrge-market-metric strong {
+  white-space: nowrap;
+}
+.chrge-market-bar-row {
+  display: grid;
+  grid-template-columns: 58px 1fr 44px;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  padding: 4px 0;
+}
+.chrge-market-bar-track {
+  height: 8px;
+  background: rgba(128,128,128,.12);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.chrge-market-bar-fill {
+  height: 100%;
+  background: #64748b;
+  border-radius: 10px;
+}
+.chrge-market-bar-row strong {
+  text-align: right;
+}
+.chrge-market-note {
+  font-size: 11px;
+  line-height: 1.5;
+  opacity: .7;
+}
+@media (max-width:700px) {
+  .chrge-market-cards,
+  .chrge-market-trends,
+  .chrge-market-districts {
+    grid-template-columns: 1fr;
+  }
+}
